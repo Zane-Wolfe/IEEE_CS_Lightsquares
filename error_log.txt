@@ -1,0 +1,40 @@
+Current Time: 2024-01-23 12:53:02.446752
+Error Message: HTTPConnectionPool(host='192.168.137.247', port=80): Max retries exceeded with url: /xled/v1/login (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x000001E2F5B22D70>, 'Connection to 192.168.137.247 timed out. (connect timeout=None)'))Current Time: 2024-04-20 12:55:07.781687
+Error Message: Too early to create image: no default root window
+
+Current Time: 2024-04-20 12:55:33.252782
+Error Message: Too early to create image: no default root window
+
+Current Time: 2024-04-20 13:20:36.969431
+Error Message: HTTPConnectionPool(host='192.168.137.85', port=80): Max retries exceeded with url: /xled/v1/login (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000017331DAF790>, 'Connection to 192.168.137.85 timed out. (connect timeout=None)'))
+
+Current Time: 2024-08-29 09:57:22.666381
+Error Message: HTTPConnectionPool(host='192.168.137.85', port=80): Max retries exceeded with url: /xled/v1/login (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000287ED0CF790>, 'Connection to 192.168.137.85 timed out. (connect timeout=None)'))
+
+Current Time: 2024-08-29 09:58:03.214996
+Error Message: HTTPConnectionPool(host='192.168.137.85', port=80): Max retries exceeded with url: /xled/v1/login (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000282AFE82DD0>, 'Connection to 192.168.137.85 timed out. (connect timeout=None)'))
+
+Current Time: 2024-08-29 09:58:45.906334
+Error Message: HTTPConnectionPool(host='192.168.137.85', port=80): Max retries exceeded with url: /xled/v1/login (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000019002A56DD0>, 'Connection to 192.168.137.85 timed out. (connect timeout=None)'))
+
+Current Time: 2024-08-29 10:01:12.703448
+Error Message: HTTPConnectionPool(host='192.168.137.85', port=80): Max retries exceeded with url: /xled/v1/login (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000133327AF790>, 'Connection to 192.168.137.85 timed out. (connect timeout=None)'))
+
+Current Time: 2025-01-16 11:08:22.347859
+Error Message: HTTPConnectionPool(host='192.168.137.253', port=80): Max retries exceeded with url: /xled/v1/login (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000013ECC7704C0>, 'Connection to 192.168.137.253 timed out. (connect timeout=None)'))
+
+Current Time: 2025-04-19 09:53:54.346038
+Error Message: [Errno 2] No such file or directory: 'C:\\Users\\Zane\\Desktop\\IEEELogo.png'
+
+Current Time: 2025-04-19 09:54:03.170780
+Error Message: [Errno 2] No such file or directory: 'C:\\Users\\Zane\\Desktop\\IEEELogo.png'
+
+Current Time: 2025-04-19 09:54:17.190742
+Error Message: [Errno 2] No such file or directory: 'C:\\Users\\Zane\\Desktop\\IEEELogo.png'
+
+Current Time: 2025-04-19 09:54:56.988829
+Error Message: [Errno 2] No such file or directory: 'C:\\Users\\Zane\\Desktop\\IEEELogo.png'
+
+Current Time: 2025-04-19 10:47:45.895030
+Error Message: [Errno 2] No such file or directory: 'C:\\Users\\Zane\\Desktop\\IEEELogo.png'
+
